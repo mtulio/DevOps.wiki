@@ -51,7 +51,3 @@ No modules described here.
 * [Puppet forge](https://forge.puppetlabs.com/puppetlabs/stdlib)
 
 ---
-
-## REFERENCES
-
-* [Markdown Here](https://github.com/adam-p/markdown-here/wiki) is a very nice repo to Markdown beginners. ;)

@@ -4,14 +4,16 @@ Modules short description and relationship.
 
 All information about the modules are described on reference.
 
-
 | Module | Description | Dependencies |
 |:-:|:-:|:-:|
-| [*mtulio-roles*](#mtulio-roles) | Puppet Business Layer | [mtulio-roles](#mtulio-profiles), [stdlib](#stdlib) |
-| [*mtulio-profiles*](#mtulio-profiles) | Puppet Implemantation Layer | [mtulio-linux](#mtulio-linux), [mtulio-ssh](#mtulio-ssh), [stdlib](#stdlib) |
-
+| [*mtulio-roles*](#mtulio-roles) | Puppet Business Layer | [stdlib](#stdlib), [mtulio-roles](#mtulio-profiles) |
+| [*mtulio-profiles*](#mtulio-profiles) | Puppet Implemantation Layer | [stdlib](#stdlib), [mtulio-linux](#mtulio-linux), [mtulio-ssh](#mtulio-ssh), [mtulio-zabbix](#mtulio-zabbix), [mtulio-dnssec](#mtulio-dnssec) |
+| [*mtulio-linux*](#mtulio-linux) | Configure Linux standard | [stdlib](#stdlib) |
+| [*mtulio-ssh*](#mtulio-ssh) | Configure SSH server (sshd) | [stdlib](#stdlib) |
+| [*mtulio-zabbix*](#mtulio-zabbix) | Configure Zabbix Agent | [stdlib](#stdlib), [firewall](#firewall) |
+| [*mtulio-dnssec*](#mtulio-dnssec) | Configure BIND server with DNSsec | [stdlib](#stdlib), [firewall](#firewall) |
 ---
-## Published modules [mtulio]
+## _**PUBLISHED**_ modules [mtulio]
 
 ### [mtulio-roles]
 * [Puppet forge](https://forge.puppetlabs.com/mtulio/roles)
@@ -21,15 +23,32 @@ All information about the modules are described on reference.
 * [Puppet forge](https://forge.puppetlabs.com/mtulio/profiles)
 * [GitHub repository](https://github.com/mtulio/puppet-mod-profiles)
 
+### [mtulio-linux]
+* [Puppet forge](https://forge.puppetlabs.com/mtulio/linux)
+* [GitHub repository](https://github.com/mtulio/puppet-mod-linux)
+
+### [mtulio-ssh]
+* [Puppet forge](https://forge.puppetlabs.com/mtulio/ssh)
+* [GitHub repository](https://github.com/mtulio/puppet-mod-ssh)
+
+### [mtulio-zabbix]
+* [Puppet forge](https://forge.puppetlabs.com/mtulio/zabbix)
+* [GitHub repository](https://github.com/mtulio/puppet-mod-zabbix)
+
+### [mtulio-dnssec]
+* [Puppet forge](https://forge.puppetlabs.com/mtulio/dnssec)
+* [GitHub repository](https://github.com/mtulio/puppet-mod-dnssec)
 
 ---
-## Local modules [mtulio - DevOps project](https://github.com/mtulio/DevOps)
+## _**LOCAL**_ modules [mtulio - DevOps project](https://github.com/mtulio/DevOps)
 
+No modules described here.
 
 ---
-## External modules
+## _**EXTERNAL**_ modules
 
-### [stdlib](https://forge.puppetlabs.com/puppetlabs/stdlib)
+### [stdlib]
+* [Puppet forge](https://forge.puppetlabs.com/puppetlabs/stdlib)
 
 ---
 

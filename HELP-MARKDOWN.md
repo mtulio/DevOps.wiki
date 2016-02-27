@@ -5,7 +5,6 @@
 * [REFERENCES](#references)
 
 ## TABLES
-***
 
 ### TABLES - EXAMPLE 01
 
@@ -59,8 +58,8 @@
 | Third row     | Cell that spans across two columns  ||
 
 ## REFERENCES
-***
 
+### DEFINITION LISTS
 <dl>
   <dt>Definition list</dt>
   <dd>Is something people use sometimes.</dd>
@@ -68,6 +67,8 @@
   <dt>Markdown in HTML</dt>
   <dd>Does *not* work **very** well. Use HTML <em>tags</em>.</dd>
 </dl>
+
+### FOOTNOTE
 
 <p>That's some text with a footnote.
    <sup id="fnref-1"><a href="#fn-1" class="footnote-ref">1</a></sup></p>
@@ -84,9 +85,9 @@
 </ol>
 </div>
 
-*** 
+
 *** 
 # BOOKMARKED
-*** 
+
 * [Byword MultiMarkdown Guide](https://bywordapp.com/markdown/guide.html)
 * [php Markdown Extra](https://michelf.ca/projects/php-markdown/extra/#table)

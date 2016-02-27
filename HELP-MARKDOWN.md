@@ -59,7 +59,9 @@
 
 ### EXAMPLE 06
 
-
+| MODULE | DESCRIPTION | PRIMARY [MODULE(S)] DEPENDENCE | FILE | PACKAGE |
+|:-:|:-:|:-:|:-:|:-:|
+| [*mtulio-roles*](#mtulio-roles) | Puppet Business Layer | [stdlib](#stdlib), [mtulio-roles](#mtulio-profiles) |
 
 ## REFERENCES
 

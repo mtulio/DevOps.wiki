@@ -49,7 +49,7 @@
 | `help()`      | Display the help window.       |
 | `destroy()`   | **Destroy your computer!**     |
 
-### EXAMPLE 06
+### EXAMPLE 05
 
 | First Header  | Second Header | Third Header         |
 | :------------ | :-----------: | -------------------: |
@@ -57,7 +57,15 @@
 | Second row    | **Cell**      | *Cell*               |
 | Third row     | Cell that spans across two columns  ||
 
+### EXAMPLE 06
+
+
+
 ## REFERENCES
+
+### BLOCKQUOTE
+
+> > > > This is a text with blockquote
 
 ### DEFINITION LISTS
 <dl>

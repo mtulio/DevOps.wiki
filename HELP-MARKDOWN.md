@@ -63,6 +63,48 @@
 |:-:|:-:|:-:|:-:|:-:|
 | [*mtulio-roles*](#mtulio-roles) | Puppet Business Layer | [stdlib](#stdlib), [mtulio-roles](#mtulio-profiles) |
 
+### EXAMPLE 07
+
+| a | a | a | a | a |
+|---|---|---|---|---|
+| b | b | b | b | b |
+| c | c | c | c |   |
+| d | a | a | c |   |
+
+*** 
+
+| a | a | a | a | a |
+|:--|:--|:--|:--|:--|
+| b | b | b | b | b |
+| c | c | c | c |   |
+| d | a | a | c |   |
+
+*** 
+
+| a | a | a | a | a |
+|--:|--:|--:|--:|--:|
+| b | b | b | b | b |
+| c | c | c | c |   |
+| d | a | a | c |   |
+
+*** 
+
+| a | a | a | a | a |
+|:-:|:-:|:-:|:-:|:-:|
+| b | b | b | b | b |
+| c | c | c | c |   |
+| d | a | a | c |   |
+
+***
+
+| Tables   |      Are      |  Cool |
+|----------|:-------------:|------:|
+| col 1 is |  left-aligned | $1600 |
+| col 2 is |    centered   |   $12 |
+| col 3 is | right-aligned |    $1 |
+    
+
+
 ## REFERENCES
 
 ### BLOCKQUOTE
